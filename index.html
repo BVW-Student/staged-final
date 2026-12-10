@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>staged. — Discover the look. Make it yours.</title>
+<meta name="claude:search" content="Mock web app for staged., an event and wedding planning platform with separate tabs for inspiration, moodboards, vendor comparison, budget tracking and guest RSVPs. Brown, cream and navy editorial look, similar to The Knot or Zola.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+  <h1 class="logo serif">staged.</h1>
+  <div class="sub"><span>EVENT PLANNING</span><i></i></div>
+  <p class="tag serif">Discover the look. Make it yours.</p>
+</header>
+<div class="tabs" role="tablist" id="tabs"></div>
+<main>
+<section class="pane" id="p-home" hidden>
+  <div class="hero2"><div><h2 class="serif">One calm place to plan the whole day.</h2><p>Find local venues, stores and vendors that fit your style and budget. Browse inspiration, price what you see, compare vendors, track your budget and manage RSVPs together.</p><div class="row"><a class="btn" href="#inspiration">Start planning</a><a class="btn ghost" href="#compare">See how vendors compare</a></div></div><div class="collage" id="collage"></div></div>
+  <div class="feat"><a href="#inspiration"><h3 class="serif">Inspiration</h3><p>Double-click a photo to price what’s in it.</p></a><a href="#moodboards"><h3 class="serif">Moodboards</h3><p>Save photos and build your palette.</p></a><a href="#compare"><h3 class="serif">Compare</h3><p>Vendors and reviews, side by side.</p></a><a href="#budget"><h3 class="serif">Budget</h3><p>See every dollar and catch overspending.</p></a><a href="#guests"><h3 class="serif">Guests</h3><p>RSVPs and headcount in one list.</p></a></div>
+  <div class="join"><h2 class="serif">Your day, staged your way.</h2><div class="add"><input id="em" type="email" placeholder="Your email" aria-label="Email"><button class="btn" id="jb">Join the waitlist</button></div><p id="jm" aria-live="polite"></p></div>
+</section>
+<section class="pane" id="p-inspiration" hidden>
+  <h2 class="serif">Inspiration</h2>
+  <p class="intro">Double-click any photo to see what’s in it, what it costs, and where to find it or something similar near you.</p>
+  <div class="split"><div><div class="seg" id="fl"></div><p class="hint">Scroll through the photos, then double-click one for the details. Double-click (or press Enter on) a photo.</p><div class="gallery" id="gal"></div></div><div class="panel" id="panel" aria-live="polite"><p class="empty">Pick a photo to identify what’s in it.</p></div></div>
+</section>
+<section class="pane" id="p-moodboards" hidden>
+  <h2 class="serif">Moodboards</h2>
+  <p class="intro">Save photos from Inspiration and group them by part of your day. Your palette builds itself.</p>
+  <div class="boards" id="boards"></div>
+</section>
+<section class="pane" id="p-compare" hidden>
+  <h2 class="serif">Compare</h2>
+  <p class="intro">Vendors lined up on the same questions, with real reviews, so you can choose without opening ten tabs.</p>
+  <div class="seg" id="seg"></div><div class="tw" id="cmp"></div>
+</section>
+<section class="pane" id="p-budget" hidden>
+  <h2 class="serif">Budget</h2>
+  <p class="intro">Set a total, see what you’ve planned in each category, and catch overspending early.</p>
+  <div class="grid2"><div class="card"><h3 class="serif">Total budget: <span id="tot"></span></h3><input type="range" id="rng" min="10000" max="50000" step="500" value="24000" style="width:100%;accent-color:var(--navy)" aria-label="Total budget"><div class="stats" style="margin-top:20px"><div><b id="spent"></b><span>planned</span></div><div><b id="left"></b><span>remaining</span></div></div></div><div class="card" id="bars"></div></div>
+</section>
+<section class="pane" id="p-guests" hidden>
+  <h2 class="serif">Guests &amp; RSVPs</h2>
+  <p class="intro">Replies land here and your headcount updates for your caterer and venue. Tap a reply to change it.</p>
+  <div class="card" style="max-width:640px"><div class="stats" id="gs"></div><div id="list"></div><div class="add"><input id="gn" placeholder="Add a guest or party" aria-label="Guest name"><button class="btn" id="ga">Add guest</button></div></div>
+</section>
+</main>
+<footer>staged. Event planning. Sample website for concept review; all vendors, prices and guests are sample content.</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
